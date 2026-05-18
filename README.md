@@ -1,7 +1,7 @@
 ## Proyecto de Automatización de Saucedemo
 
 # Autor: Mora Vigorito Mansilla
-# Comisión:
+# Comisión: 26142
 
 # Propósito del proyecto
 # Comprobar la funcionalidad de la página Saucedemo. 
